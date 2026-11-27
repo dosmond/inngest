@@ -1,0 +1,21 @@
+npm/package.json
+  s_171b8c988d61b6::t_b7cae0f0f8397d 29
+npm/package-lock.json
+  s_171b8c988d61b6::t_de211932fe61dd 12,113-116,118,608-610
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "89e37a4a6b3ec4225b647a804e1b6d560cad609d",
+  "prompts": {},
+  "sessions": {
+    "s_171b8c988d61b6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1e73a10a-f0fc-4d8d-a43e-07ce0da4fcf5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Daniel Osmond <daniel@remihq.com>"
+    }
+  }
+}
